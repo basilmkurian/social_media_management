@@ -1,0 +1,68 @@
+[
+  {
+    "model": "accounts.platform",
+    "pk": 1,
+    "fields": {
+      "name": "Twitter / X",
+      "slug": "twitter",
+      "is_active": true,
+      "api_config": {"char_limit": 280},
+      "icon_url": ""
+    }
+  },
+  {
+    "model": "accounts.platform",
+    "pk": 2,
+    "fields": {
+      "name": "Instagram",
+      "slug": "instagram",
+      "is_active": true,
+      "api_config": {"char_limit": 2200},
+      "icon_url": ""
+    }
+  },
+  {
+    "model": "accounts.platform",
+    "pk": 3,
+    "fields": {
+      "name": "LinkedIn",
+      "slug": "linkedin",
+      "is_active": true,
+      "api_config": {"char_limit": 3000},
+      "icon_url": ""
+    }
+  },
+  {
+    "model": "accounts.platform",
+    "pk": 4,
+    "fields": {
+      "name": "Facebook",
+      "slug": "facebook",
+      "is_active": true,
+      "api_config": {"char_limit": 63206},
+      "icon_url": ""
+    }
+  },
+  {
+    "model": "accounts.platform",
+    "pk": 5,
+    "fields": {
+      "name": "YouTube",
+      "slug": "youtube",
+      "is_active": true,
+      "api_config": {"char_limit": 5000},
+      "icon_url": ""
+    }
+  },
+  {
+    "model": "accounts.platform",
+    "pk": 6,
+    "fields": {
+      "name": "TikTok",
+      "slug": "tiktok",
+      "is_active": true,
+      "api_config": {"char_limit": 2200},
+      "icon_url": ""
+    }
+  }
+]
